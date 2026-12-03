@@ -16,6 +16,7 @@ We build Squirrel in the open: a native app that stays out of your way, and a se
 |---|---|
 | [**squirrel**](https://github.com/SquirrelScreenshot/squirrel) | The Windows app: a 3 MB tray app written in Rust. Captures at your screen's real resolution and uploads over HTTPS. |
 | [**squirrel-server**](https://github.com/SquirrelScreenshot/squirrel-server) | The image host behind the links. Run it publicly or privately with one Docker command. |
+| [**docs**](https://github.com/SquirrelScreenshot/docs) | [docs.sqrl.abdullahcxd.org](https://docs.sqrl.abdullahcxd.org): installing, settings, self-hosting and the API. |
 | [**website**](https://github.com/SquirrelScreenshot/website) | The project website, served from a Cloudflare Worker, plus the source of the video above. |
 
 ## Get it

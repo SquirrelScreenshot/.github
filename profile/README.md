@@ -20,6 +20,6 @@ We build Squirrel in the open: a native app that stays out of your way, and a se
 
 ## Get it
 
-Download the installer from the [latest release](https://github.com/SquirrelScreenshot/squirrel/releases/latest). It installs without admin rights. To keep your screenshots on your own domain, [run your own server](https://github.com/SquirrelScreenshot/squirrel-server#run-it) and point the app at it.
+See [squirrel.abdullahcxd.org](https://squirrel.abdullahcxd.org), or download the installer from the [latest release](https://github.com/SquirrelScreenshot/squirrel/releases/latest). It installs without admin rights. To keep your screenshots on your own domain, [run your own server](https://github.com/SquirrelScreenshot/squirrel-server#run-it) and point the app at it.
 
 Everything here is MIT licensed. Issues and pull requests are welcome.

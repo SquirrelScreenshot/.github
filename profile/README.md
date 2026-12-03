@@ -6,7 +6,7 @@
 
 <p align="center"><img src="showcase.gif" alt="Squirrel capturing part of a chart with Ctrl+Shift+S, then the link unfurling into a preview in a chat" width="720"></p>
 
-Press **Ctrl+Shift+S**, drag over what you want to share, and its link is on your clipboard. Paste it anywhere and it unfurls into the screenshot itself.
+Press **Ctrl+Shift+S**, drag over what you want to share, and it's on your clipboard. Turn on uploading and you get a link instead, which unfurls into the screenshot itself wherever you paste it.
 
 We build Squirrel in the open: a native app that stays out of your way, and a server anyone can run. There are no accounts and no API keys. Uploads are cleaned of hidden metadata, and whoever uploads a screenshot can delete it at any time.
 
